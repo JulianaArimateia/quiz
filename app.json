@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Quiz Mobile",
+    "slug": "quiz-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "quizmobile",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#030712"
+      },
+      "package": "com.quizmobile.app"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
